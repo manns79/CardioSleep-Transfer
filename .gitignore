@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+
+data/raw/**
+data/interim/**
+data/processed/**
+!data/**/
+!data/**/.gitkeep
+!data/README.md
+
+results/summary/**
+!results/summary/.gitkeep
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
